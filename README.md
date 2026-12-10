@@ -142,7 +142,7 @@ AI-powered web platform integrating intelligent data-processing capabilities thr
 - 🚀 Top 100 – National-Level Space Quiz
 - 🎤 Technical Symposium Event Coordinator
 - 🧩 Active LeetCode Problem Solving
-- 🔥 700+ Day Duolingo Streak
+- 🔥 790+ Day Duolingo Streak
 - 📚 Continuous Technical Learning
 
 ---
